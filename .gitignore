@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# local runtime data & secrets
+/data/
+.env*
+*.log
+
+# misc
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
